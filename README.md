@@ -70,7 +70,7 @@ automated as a zero-dependency CLI (`node src/index.ts --dir <project>`): real T
 import graph including `tsconfig` path aliases, token-window duplicates with renamed copies,
 conservative reachability rules, `// debt:keep` protection, JSON summary on stdout and a full
 Markdown report in `output/debt.md`. 42 tests, read-only on your code, offline, no model
-calls. Paid edition on Agensi: https://www.agensi.io/skills/ai-code-debt-auditor-grade-your-vibe-coded-code ($5, one-time).
+calls. Paid edition on Agensi: https://www.agensi.io/r/WINSOFTLABS30?to=/skills/ai-code-debt-auditor-grade-your-vibe-coded-code ($5, one-time).
 
 ## Honest limits
 
